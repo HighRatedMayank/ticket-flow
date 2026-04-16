@@ -31,6 +31,8 @@ app.get('/favicon.ico', (req, res) => res.status(204).end());
 
 // API Routes
 app.use('/api/v1/auth', require('./routes/v1/auth.routes'));
+app.use('/api/v1/tickets', require('./routes/v1/ticket.routes'));
+app.use('/api/v1/users', require('./routes/v1/user.routes'));
 
 // Global Error Handler
 app.use((err, req, res, next) => {
