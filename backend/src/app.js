@@ -29,6 +29,9 @@ app.get('/health', (req, res) => {
 // Avoid 404 on favicon
 app.get('/favicon.ico', (req, res) => res.status(204).end());
 
+// API Routes
+app.use('/api/v1/auth', require('./routes/v1/auth.routes'));
+
 // Global Error Handler
 app.use((err, req, res, next) => {
   err.statusCode = err.statusCode || 500;
