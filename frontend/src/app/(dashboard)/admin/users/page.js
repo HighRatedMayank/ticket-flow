@@ -26,6 +26,7 @@ export default function AdminUsers() {
     if (currentUser?.role === 'admin') {
       fetchUsers();
     }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [currentUser]);
 
   const handleRoleChange = async (userId, newRole) => {

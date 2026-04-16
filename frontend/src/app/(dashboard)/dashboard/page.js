@@ -53,7 +53,7 @@ export default function Dashboard() {
     <div>
       <div style={{ marginBottom: '2rem' }}>
         <h1 style={{ fontSize: '1.875rem', fontWeight: 'bold' }}>Dashboard</h1>
-        <p style={{ color: 'var(--text-secondary)' }}>Welcome back, {user?.name}. Here's an overview of your support tickets.</p>
+        <p style={{ color: 'var(--text-secondary)' }}>Welcome back, {user?.name}. Here&apos;s an overview of your support tickets.</p>
       </div>
 
       <div style={{ 

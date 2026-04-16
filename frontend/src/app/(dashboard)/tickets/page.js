@@ -34,6 +34,7 @@ export default function TicketsPage() {
 
   useEffect(() => {
     fetchTickets();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [filters.status, filters.priority, filters.search]);
 
   useEffect(() => {

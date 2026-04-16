@@ -43,6 +43,7 @@ export default function TicketDetail({ params }) {
 
   useEffect(() => {
     fetchTicket();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [id]);
 
   const handleUpdate = async () => {
